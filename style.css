@@ -87,6 +87,23 @@ h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 20px; }
 }
 .contact-box p { margin: 4px 0; }
 
+.card.live { border-color: color-mix(in srgb, var(--accent-2) 45%, var(--line)); }
+.badge.ok { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 45%, var(--line)); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: auto; padding-top: 10px; }
+.play {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 12px;
+  background: var(--text); color: var(--bg); font-weight: 700; font-size: 0.9rem; text-decoration: none;
+}
+.play::before { content: "▶"; font-size: 0.8rem; color: var(--accent-2); }
+.play:hover { color: var(--bg); opacity: 0.88; }
+.actions .sub { font-size: 0.85rem; color: var(--muted); }
+.socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.socials a {
+  padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none;
+  color: var(--text); font-size: 0.9rem;
+}
+.socials a:hover { border-color: var(--accent); color: var(--accent); }
+
 /* Rechtstexte */
 .legal { padding: 56px 0 40px; }
 .legal h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); letter-spacing: -0.03em; margin: 0 0 8px; }
