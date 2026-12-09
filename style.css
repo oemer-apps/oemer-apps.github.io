@@ -104,6 +104,30 @@ h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 20px; }
 }
 .socials a:hover { border-color: var(--accent); color: var(--accent); }
 
+/* Screenshots & Platzhalter */
+.card { overflow: hidden; }
+.shots {
+  display: flex; gap: 8px; margin: -22px -22px 10px; padding: 16px 16px 14px;
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg));
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+.shots::-webkit-scrollbar { display: none; }
+.shots img {
+  width: 30%; min-width: 96px; height: auto; aspect-ratio: 9 / 16; object-fit: cover; object-position: top;
+  border-radius: 12px; border: 1px solid var(--line); scroll-snap-align: start; flex: 0 0 auto;
+}
+.placeholder {
+  margin: -22px -22px 10px; min-height: 190px; display: grid; place-items: center; align-content: center; gap: 6px;
+  font-size: 3.2rem; color: #fff; text-align: center;
+}
+.placeholder small { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.85; }
+.ph-love { background: linear-gradient(135deg, #ff7aa2, #b76cff); }
+.ph-cat { background: linear-gradient(135deg, #f5c27a, #d98a4b); }
+.ph-neon { background: radial-gradient(circle at 30% 30%, #2fd3b4 0, transparent 45%), radial-gradient(circle at 75% 70%, #ff3ea5 0, transparent 45%), #0b0c1a; }
+.card .head { display: flex; align-items: center; gap: 12px; }
+.card .head .icon { width: 40px; height: 40px; font-size: 1.2rem; flex: 0 0 auto; }
+.card .head h3 { margin: 0; }
+
 /* Rechtstexte */
 .legal { padding: 56px 0 40px; }
 .legal h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); letter-spacing: -0.03em; margin: 0 0 8px; }
