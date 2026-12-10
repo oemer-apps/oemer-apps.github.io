@@ -197,3 +197,6 @@ footer.site nav { display: flex; gap: 18px; flex-wrap: wrap; }
   nav.main a[href="#bald"], nav.main a[href="impressum.html"] { display: none; }
 }
 .lb-nav, .lightbox .modal-x { z-index: 2; }
+.shots.land img { aspect-ratio: 16 / 9; width: 62%; min-width: 170px; }
+.detail .shots.land img { width: 440px; min-width: 260px; }
+@media (max-width: 600px) { .detail .shots.land img { width: 300px; } }
